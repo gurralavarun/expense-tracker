@@ -25,32 +25,23 @@ Smart Expense Tracker API is a RESTful web application built using Java Spring B
 
 ```
 expense-tracker/
-│── src/
-│   ├── main/
-│   │   └── java/
-│   │       └── com.example.expense_tracker/
-│   │           ├── controller/
-│   │           ├── model/
-│   │           ├── repository/
-│   │           ├── service/
-│   │           └── ExpenseTrackerApplication.java
-│   └── test/
-│       └── java/
-│           ├── ExpenseTrackerApplicationTests.java
-│           └── repository/
-│               └── ExpenseRepositoryTest.java
-│
 ├── README.md
 ├── AI_NOTES.md
-└── pom.xml
+├── pom.xml
+└── src/
+    ├── main/
+    │   └── java/
+    └── test/
+        └── java/
 ```
+
 
 ## Installation
 
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/gurralavarun/expense-tracker.git
 ```
 
 Navigate to the project directory:
@@ -100,7 +91,7 @@ Example Request:
 
 ### Get Expenses by Category
 
-**GET** `/expenses/category?category=Personal`
+**GET** `/expenses/category?category=Food`
 
 ### Get Total Expenses
 
@@ -108,7 +99,7 @@ Example Request:
 
 ### Get Total Expenses by Category
 
-**GET** `/expenses/total/category?category=Personal`
+**GET** `/expenses/total/category?category=Food`
 
 ### Delete Expense
 

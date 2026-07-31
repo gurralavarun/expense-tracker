@@ -8,24 +8,24 @@ ChatGPT was used as an assistant during the development of this project.
 
 The AI assistant helped with:
 
+- Understanding the Spring Boot project structure
+- Reviewing the Controller, Service, and Repository architecture
 - Writing sample JUnit test cases
 - Improving project documentation (README)
-- Reviewing the project structure before submission
+- Reviewing the project before final submission
 
 ## Developer Contributions
 
 The following work was completed and verified by me:
 
-- Understanding the Spring Boot project structure
-- Organizing the application into Controller, Service, and Repository layers
-- REST API design
 - Implemented the Expense model
 - Developed the REST Controller
 - Implemented the Service layer
 - Developed the Repository using an in-memory ArrayList
 - Implemented CRUD operations
-- Tested all REST endpoints using Postman
-- Debugged and fixed project issues
+- Created and verified the REST API endpoints
+- Tested all endpoints using Postman
+- Debugged and resolved project issues
 - Verified successful Maven build and JUnit tests
 
 ## Validation Process
